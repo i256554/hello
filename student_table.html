@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Records</title>
+</head>
+<body>
+
+    <h1>Student Information Table</h1>
+
+    <table border="4", style = "background-color: bisque;">
+        <tr>
+            <th style = "color: black;">Student ID</th>
+            <th style = "font: bold;">Name</th>
+            <th style = "color: black;">Age</th>
+            <th style = "color: black;">Gender</th>
+            <th style = "font-family: sans-serif;">Marks</th>
+            <th style = "font-family: sans-serif;">City</th>
+        </tr>
+
+        <tr style = "font-family: sans-serif; text-align:center">
+            <td>101</td>
+            <td>Zainab Khan</td>
+            <td>18</td>
+            <td>Female</td>
+            <td>456</td>
+            <td>Lahore</td>
+        </tr>
+
+        <tr style = "font-family: sans-serif; text-align:center">
+            <td>102</td>
+            <td>Ali Ahmed</td>
+            <td>18</td>
+            <td>Male</td>
+            <td>489</td>
+            <td>Larkana</td>
+        </tr>
+
+        <tr style = "font-family: sans-serif; text-align:center">
+            <td>103</td>
+            <td>Sara Ahmed</td>
+            <td>16</td>
+            <td>Female</td>
+            <td>472</td>
+            <td>Islamabad</td>
+        </tr>
+
+        <tr style = "font-family: sans-serif; text-align:center">
+            <td>104</td>
+            <td>Hamza Malik</td>
+            <td>17</td>
+            <td>Male</td>
+            <td>450</td>
+            <td>Rawalpindi</td>
+        </tr>
+
+        <tr style = "font-family: sans-serif; text-align:center">
+            <td>105</td>
+            <td>Fatima Ali</td>
+            <td>18</td>
+            <td>Female</td>
+            <td>498</td>
+            <td>Quetta</td>
+        </tr>
+
+    </table>
+    <br>
+    <button onclick="showStudentInfo()">Show Student Info</button>
+    <button onclick="showLabInfo()">Show Lab Info</button>
+    <button onclick="ALERT()">ALERT</button>
+    <script>
+        function showStudentInfo() {
+        console.log("Displaying student information...");
+        window.alert("This webpage displays student records in an HTML table.");
+        }
+        function showLabInfo() {
+        console.log("Displaying lab information...");
+        window.alert("Lab 11 covers HTML, CSS, and a basic introduction to JavaScript.");
+        }
+        function ALERT(){
+            window.alert("Hi, Ali");
+        }
+    </script>
+
+
+</body>
+</html>
